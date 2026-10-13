@@ -9,6 +9,12 @@ I work on systems where execution, state, resources, coordination, and failure b
 
 ## Selected Work
 
+### Agentic Systems Portfolio
+
+Two executable agentic workflows: **model-authored software defect repair** and **catalog-to-published-content reconciliation**. The local vertical has demonstrated real DeepSeek inference, failing-before/passing-after Git correction with a persistent candidate commit, and authenticated HTTP catalog updates with independent readback. A subsequent two-model run generated a policy-grounded catalog correction and stopped for explicit approval; model-driven publication and production qualification remain open.
+
+[repository](https://github.com/vbsamuel/agentic-systems-portfolio) · [execution architecture](https://github.com/vbsamuel/agentic-systems-portfolio#current-operational-vertical-and-observed-outcome-2026-10-13) · [observed qualification evidence](https://github.com/vbsamuel/agentic-systems-portfolio/blob/main/evidence/2026-10-13-two-agent-vertical-qualification.md)
+
 ### Inference systems experiments
 
 Controlled experiments in inference serving and accelerator behavior. Each experiment keeps the failure case, the recorded measurements, and the boundary of what the data can support.
