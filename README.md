@@ -9,11 +9,13 @@ I work on systems where execution, state, resources, coordination, and failure b
 
 ## Selected Work
 
-### Agentic Systems Portfolio
+### [Agentic Systems Portfolio](https://github.com/vbsamuel/agentic-systems-portfolio)
 
-Two executable agentic workflows: **model-authored software defect repair** and **catalog-to-published-content reconciliation**. The local vertical has demonstrated real DeepSeek inference, failing-before/passing-after Git correction with a persistent candidate commit, and authenticated HTTP catalog updates with independent readback. A subsequent two-model run generated a policy-grounded catalog correction and stopped for explicit approval; model-driven publication and production qualification remain open.
+A failing test gives a model a specific defect to fix. The reviewer sees the exact replacement before any edit. After approval, the Python runner applies the change in a detached Git worktree, reruns the test and saves a candidate commit if validation passes. The source branch stays unchanged.
 
-[repository](https://github.com/vbsamuel/agentic-systems-portfolio) · [execution architecture](https://github.com/vbsamuel/agentic-systems-portfolio#current-operational-vertical-and-observed-outcome-2026-10-13) · [observed qualification evidence](https://github.com/vbsamuel/agentic-systems-portfolio/blob/main/evidence/2026-10-13-two-agent-vertical-qualification.md)
+A second engineer can replay the decision without calling the model and compare the committed bytes with the approved edit. If a product update loses its HTTP response, the [publication workflow](https://github.com/vbsamuel/agentic-systems-portfolio/blob/main/CATALOG_AGENT.md) compares the published state with the intended change before anyone retries.
+
+[Quickstart](https://github.com/vbsamuel/agentic-systems-portfolio/blob/main/QUICKSTART.md) · [Execution and evidence](https://github.com/vbsamuel/agentic-systems-portfolio/blob/main/SERVICE_MODEL.md) · [Operator workflows](https://github.com/vbsamuel/agentic-systems-portfolio/blob/main/docs/WORKFLOWS.md) · [CI](https://github.com/vbsamuel/agentic-systems-portfolio/actions/workflows/verify.yml)
 
 ### Inference systems experiments
 
